@@ -1,0 +1,1 @@
+docker compose -f docker-compose.db.yml exec repbase-db /bin/bash 

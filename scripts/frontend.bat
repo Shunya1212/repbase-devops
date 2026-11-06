@@ -1,0 +1,1 @@
+docker compose -f docker-compose.frontend.yml exec repbase-frontend /bin/bash 
